@@ -4,7 +4,10 @@
     "slug": "flagged",
     "version": "1.0.3",
     "icon": "./assets/images/app_icon.png",
-    "platforms": ["ios", "android"],
+    "platforms": [
+      "ios",
+      "android"
+    ],
     "scheme": "flagged",
     "orientation": "portrait",
     "plugins": [
@@ -56,9 +59,9 @@
         "expo-build-properties",
         {
           "android": {
-            "compileSdkVersion": 35,
-            "targetSdkVersion": 35,
-            "buildToolsVersion": "35.0.0"
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "buildToolsVersion": "36.0.0"
           }
         }
       ],
@@ -75,7 +78,9 @@
         }
       ],
       "expo-secure-store",
-      "expo-router"
+      "expo-router",
+      "expo-web-browser",
+      "expo-status-bar"
     ],
     "android": {
       "package": "com.minimal_apps.flagged",
