@@ -2,7 +2,7 @@
 
 import { createContext, useState, useContext, useEffect, ReactNode } from 'react';
 import * as FileSystem from 'expo-file-system/legacy';
-import CountryDataFetcher from '../app/components/api/CountryDataFetcher';
+import CountryDataFetcher from '../services/CountryDataFetcher';
 
 interface CountryData {
   name: string;
